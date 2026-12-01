@@ -3,7 +3,7 @@
 **Hit every sigil once. Never twice.** A 60-second arcade game built to run unattended at an esports booth.
 
 **Play:** https://shine-5705.github.io/once-arcade/ (mouse, touch or pen; keyboard for menus) ·
-**Video:** see the Devpost entry · **Licence:** MIT
+**Video:** see the Devpost entry · **License:** MIT
 
 Cloud9 × JetBrains "Sky's The Limit" Hackathon 2026, **Category 3: Event Mini Game**. Built with JetBrains
 WebStorm ([how](docs/JETBRAINS.md)).

@@ -38,8 +38,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .brand small { font-weight: 500; letter-spacing: 0.04em; color: var(--muted); font-size: 13px; }
 .demo-tag { position: absolute; right: 3vw; top: 3.2vh; font-size: 12px; letter-spacing: 0.18em; color: var(--muted); border: 1px solid var(--line); padding: 5px 10px; border-radius: 999px; }
 
-.attract { grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr); gap: 5vw; align-items: center; max-width: 1500px; margin: 0 auto; }
-.hero h1 { font-size: clamp(44px, 8.6vh, 112px); line-height: 0.98; letter-spacing: -0.035em; margin: 0 0 2.4vh; font-weight: 750; }
+.attract { grid-template-columns: minmax(0, 1.5fr) minmax(300px, 0.6fr); gap: 5vw; align-items: center; max-width: 1500px; margin: 0 auto; }
+.hero h1 { font-size: clamp(44px, 7.6vh, 100px); line-height: 0.98; letter-spacing: -0.035em; margin: 0 0 2.4vh; font-weight: 750; }
 .hero h1 span { color: var(--muted); }
 .hero p { font-size: clamp(16px, 2.2vh, 22px); color: var(--muted); max-width: 34ch; line-height: 1.5; margin: 0 0 4vh; }
 .cta { display: inline-flex; align-items: center; gap: 14px; padding: 18px 30px; border-radius: 14px; border: 0; background: var(--text); color: #070b16; font-weight: 700; font-size: clamp(17px, 2.3vh, 24px); box-shadow: 0 10px 40px rgba(56, 189, 248, 0.18); }
@@ -50,7 +50,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .meta b { color: var(--text); font-weight: 600; }
 
 .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
-.panel h3 { margin: 0 0 14px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; display: flex; justify-content: space-between; }
+.panel h3 { gap: 16px; margin: 0 0 14px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; display: flex; justify-content: space-between; }
 .board { list-style: none; margin: 0; padding: 0; font-variant-numeric: tabular-nums; }
 .board li { display: grid; grid-template-columns: 28px 1fr auto; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 17px; }
 .board li:first-child { border-top: 0; }
