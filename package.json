@@ -1,0 +1,20 @@
+{
+  "name": "once",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "ONCE: a 60-second booth arcade game. Hit every sigil once. Never twice.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.ts",
+    "simulate": "node scripts/simulate.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
