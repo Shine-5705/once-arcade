@@ -10,7 +10,7 @@ export interface Spawn {
   /** absolute series time in ms */
   at: number
   lifetimeMs: number
-  /** normalised playfield position: x in [0,1] of width, y in [0,1] of height */
+  /** normalized playfield position: x in [0,1] of width, y in [0,1] of height */
   x: number
   y: number
   /** true if this is the sigil's first-ever appearance in the series */

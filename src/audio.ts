@@ -1,4 +1,4 @@
-/** All sound is synthesised in the browser (WebAudio). No samples, no third-party music. */
+/** All sound is synthesized in the browser (WebAudio). No samples, no third-party music. */
 export class Sfx {
   private ac: AudioContext | null = null
   enabled = true

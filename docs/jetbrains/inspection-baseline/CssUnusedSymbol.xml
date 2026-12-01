@@ -1,0 +1,134 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>49</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector ghost is never used</description>
+  <highlighted_element>.ghost</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>58</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector r is never used</description>
+  <highlighted_element>.r</highlighted_element>
+  <language>CSS</language>
+  <offset>10</offset>
+  <length>2</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>59</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector n is never used</description>
+  <highlighted_element>.n</highlighted_element>
+  <language>CSS</language>
+  <offset>10</offset>
+  <length>2</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>60</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector me is never used</description>
+  <highlighted_element>.me</highlighted_element>
+  <language>CSS</language>
+  <offset>9</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>61</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector empty is never used</description>
+  <highlighted_element>.empty</highlighted_element>
+  <language>CSS</language>
+  <offset>7</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>90</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector on is never used</description>
+  <highlighted_element>.on</highlighted_element>
+  <language>CSS</language>
+  <offset>5</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>98</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector op is never used</description>
+  <highlighted_element>.op</highlighted_element>
+  <language>CSS</language>
+  <offset>0</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>101</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector sub is never used</description>
+  <highlighted_element>.sub</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>105</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector actions is never used</description>
+  <highlighted_element>.actions</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>107</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector danger is never used</description>
+  <highlighted_element>.danger</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>108</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector primary is never used</description>
+  <highlighted_element>.primary</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem></problems>

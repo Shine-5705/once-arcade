@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/style.css</file>
+  <line>46</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/style.css" />
+  <problem_class id="CssInvalidPropertyValue" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Invalid property value</problem_class>
+  <description>Mismatched property value ([&amp;lt;font-style&amp;gt; || &amp;lt;font-variant-css2&amp;gt; || &amp;lt;font-weight&amp;gt; || &amp;lt;font-width-css3&amp;gt;]? &amp;lt;font-size&amp;gt; [/ &amp;lt;line-height&amp;gt;]? &amp;lt;font-family&amp;gt;# | &amp;lt;system-font-family-name&amp;gt; | &amp;lt;apple-system-font&amp;gt; | &amp;lt;moz-system-font&amp;gt;)</description>
+  <highlighted_element>inherit</highlighted_element>
+  <language>CSS</language>
+  <offset>27</offset>
+  <length>8</length>
+</problem>
+</problems>

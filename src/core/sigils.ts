@@ -1,7 +1,7 @@
 /**
  * 24 original sigils: 6 outer shapes x 4 inner marks.
- * Each mark also has its own colour, so two sigils always differ in shape AND/OR in a mark that has
- * both a distinct glyph and a distinct colour (readable for colour-blind players).
+ * Each mark also has its own color, so two sigils always differ in shape AND/OR in a mark that has
+ * both a distinct glyph and a distinct color (readable for color-blind players).
  */
 export const SHAPES = ['circle', 'triangle', 'square', 'diamond', 'hexagon', 'star'] as const
 export const MARKS = ['dot', 'bar', 'cross', 'ring'] as const

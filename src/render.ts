@@ -86,10 +86,10 @@ export function sigilDataUrl(id: number, size = 144, outline = OUTLINE): string 
 interface Fx { kind: 'burst' | 'text' | 'fly' | 'cross' | 'ripple'; t0: number; dur: number; x: number; y: number; color: string; text?: string; sigil?: number; tx?: number; ty?: number; size?: number }
 
 export class Renderer {
-  private ctx: CanvasRenderingContext2D
+  private readonly ctx: CanvasRenderingContext2D
   private fx: Fx[] = []
   private shakeUntil = 0
-  private trayPulse = new Map<number, number>()
+  private readonly trayPulse = new Map<number, number>()
   reducedMotion = false
   dpr = 1
   cssW = 0
@@ -112,14 +112,14 @@ export class Renderer {
     this.rect = playfield(this.cssW, this.cssH)
   }
 
-  /** CSS-pixel point -> normalised playfield coords */
+  /** CSS-pixel point -> normalized playfield coords */
   toField(px: number, py: number): { x: number; y: number } {
     return { x: (px - this.rect.x) / this.rect.w, y: (py - this.rect.y) / this.rect.h }
   }
 
   private fp(x: number, y: number) { return { x: this.rect.x + x * this.rect.w, y: this.rect.y + y * this.rect.h } }
 
-  /** slot centre of a sigil in the burn tray */
+  /** slot center of a sigil in the burn tray */
   traySlot(g: Game, sigil: number): { x: number; y: number } {
     const round = g.schedule.introduced.findIndex(ids => ids.includes(sigil))
     const i = g.schedule.introduced[round].indexOf(sigil)
@@ -173,6 +173,11 @@ export class Renderer {
       const p = this.fp(s.x, s.y)
       const pop = this.reducedMotion ? 1 : Math.min(1, 0.55 + age / 180)
       const fade = age > life * 0.8 ? 1 - (age - life * 0.8) / (life * 0.2) * 0.6 : 1
+      const glow = ctx.createRadialGradient(p.x, p.y, R * 0.2, p.x, p.y, R * 2)
+      glow.addColorStop(0, SIGILS[s.sigil].color + '2e')
+      glow.addColorStop(1, SIGILS[s.sigil].color + '00')
+      ctx.fillStyle = glow
+      ctx.fillRect(p.x - R * 2, p.y - R * 2, R * 4, R * 4)
       drawSigil(ctx, SIGILS[s.sigil], p.x, p.y, R * pop, fade)
       // timer ring
       ctx.save()

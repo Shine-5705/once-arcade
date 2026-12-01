@@ -1,6 +1,6 @@
-/** Tunable game rules. Defaults give a ~55 second session: 3 games of 15 s plus short cards. */
+/** Tunable game rules. Defaults give a 55-second session: 3 games of 15 s plus short cards. */
 export interface RoundRule {
-  /** sigils introduced for the first time in this game */
+  /** how many sigils debut in this game */
   newSigils: number
   /** how many times each new sigil appears in this game (1st = points, later = traps) */
   appearances: number

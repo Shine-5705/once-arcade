@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/core/config.ts</file>
+  <line>1</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/core/config.ts" />
+  <problem_class id="GrazieInspection" severity="GRAMMAR_ERROR" attribute_key="GRAMMAR_ERROR">Grammar</problem_class>
+  <description>When '55-second' is used as a modifier, it is usually spelled with a hyphen.</description>
+  <highlighted_element>55 second</highlighted_element>
+  <language>TypeScript</language>
+  <offset>41</offset>
+  <length>9</length>
+</problem>
+</problems>

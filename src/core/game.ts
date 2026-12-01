@@ -126,7 +126,7 @@ export class Game {
 
   isBurned(sigil: number): boolean { return this.burned.has(sigil) }
 
-  /** a tap/click at normalised playfield coords (x of width, y of height) */
+  /** a tap/click at normalized playfield coords (x of width, y of height) */
   tap(x: number, y: number, t: number): GameEvent {
     this.update(t)
     let best: Spawn | null = null, bestD = Infinity

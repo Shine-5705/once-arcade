@@ -152,11 +152,12 @@ function showResults(st: Stats) {
   wireInitials('')
 }
 
+/** Cosmetic titles. Thresholds were set from scripted-bot runs (scripts/simulate.ts), not from real players. */
 function tier(score: number): string {
-  if (score >= 5000) return 'Stratosphere'
+  if (score >= 4500) return 'Stratosphere'
   if (score >= 3500) return 'Thunderhead'
-  if (score >= 2000) return 'Cumulus'
-  if (score >= 900) return 'Stratus'
+  if (score >= 2500) return 'Cumulus'
+  if (score >= 1500) return 'Stratus'
   return 'Cirrus'
 }
 
@@ -203,23 +204,15 @@ function showOperator() {
   const el = document.createElement('div')
   el.className = 'op'
   const today_ = todaysBoard().length
-  el.innerHTML = `<div class="panel" role="dialog" aria-label="Operator settings">
-    <h2>Booth operator</h2><div class="sub">Shift+O or five quick taps in the top-left corner opens this. Settings stay on this device.</div>
-    <label>Pattern <select id="o-mode"><option value="daily">Daily (same for everyone today)</option><option value="session">Session code</option></select></label>
-    <label>Session code <input type="text" id="o-session" maxlength="16" value="${esc(settings.session)}"/></label>
-    <label>Run length <select id="o-len"><option value="standard">Standard, 55 s</option><option value="quick">Quick, 40 s (busy booth)</option></select></label>
-    <label>Sound <input type="checkbox" id="o-sound" ${settings.sound ? 'checked' : ''}/></label>
-    <label>Reduced motion <input type="checkbox" id="o-rm" ${settings.reducedMotion ? 'checked' : ''}/></label>
-    <label>Back to start after (s) <input type="text" id="o-idle" value="${settings.idleSec}" style="width:70px"/></label>
-    <div class="actions">
-      <button class="primary" id="o-save">Save and close</button>
-      <button id="o-full">Fullscreen</button>
-      <button id="o-csv">Export board (CSV)</button>
-      <button class="danger" id="o-reset">Clear today's board (${today_})</button>
-    </div></div>`
+  el.append((document.getElementById('tpl-op') as HTMLTemplateElement).content.cloneNode(true))
+  ;(el.querySelector('#o-session') as HTMLInputElement).value = settings.session
+  ;(el.querySelector('#o-idle') as HTMLInputElement).value = String(settings.idleSec)
+  el.querySelector('#o-count')!.textContent = String(today_)
   overlay.appendChild(el)
   ;(el.querySelector('#o-mode') as HTMLSelectElement).value = settings.mode
   ;(el.querySelector('#o-len') as HTMLSelectElement).value = settings.length
+  ;(el.querySelector('#o-sound') as HTMLInputElement).checked = settings.sound
+  ;(el.querySelector('#o-rm') as HTMLInputElement).checked = settings.reducedMotion
   el.addEventListener('pointerdown', e => e.stopPropagation())
   el.querySelector('#o-save')!.addEventListener('click', () => {
     settings.mode = (el.querySelector('#o-mode') as HTMLSelectElement).value as Settings['mode']
@@ -350,7 +343,7 @@ function updateHud(g: Game, t: number) {
     if (lastPhase !== `gap${r}`) {
       lastPhase = `gap${r}`
       const next = r + 2
-      card.innerHTML = `<div><div class="gap-title">Game ${next}</div><div class="gap-sub">${g.burned.size} burned and still burned. ${g.cfg.rounds[r + 1]?.newSigils ?? 0} new sigils join.</div></div>`
+      card.innerHTML = `<div><div class="gap-title">Game ${next}</div><div class="gap-sub">Your ${g.burned.size} burns stay burned. ${g.cfg.rounds[r + 1]?.newSigils ?? 0} new sigils join.</div></div>`
     }
   } else if (lastPhase !== `play${r}`) {
     lastPhase = `play${r}`

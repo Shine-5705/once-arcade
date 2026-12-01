@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/src/render.ts</file>
+  <line>89</line>
+  <module>once</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/src/render.ts" />
+  <problem_class id="TypeScriptFieldCanBeMadeReadonly" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Field can be readonly</problem_class>
+  <description>Field can be readonly</description>
+  <highlighted_element>private</highlighted_element>
+  <language>TypeScript</language>
+  <offset>2</offset>
+  <length>7</length>
+</problem>
+</problems>

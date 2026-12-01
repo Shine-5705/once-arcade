@@ -1,0 +1,24 @@
+CssInvalidPropertyValue	src/style.css:46	Mismatched property value ([&lt;font-style&gt; || &lt;font-variant-css2&gt; || &lt;font-weight&gt; || &lt;font-width-css3&gt;]? &lt;font-size&gt; [/ &lt;line-height&gt;]? &lt;font-family&gt;# | &lt;system-font-family-name&gt; | &lt;apple-system-font&gt; | &lt;moz-system-font&gt;)
+CssUnusedSymbol	src/style.css:49	Selector ghost is never used
+CssUnusedSymbol	src/style.css:58	Selector r is never used
+CssUnusedSymbol	src/style.css:59	Selector n is never used
+CssUnusedSymbol	src/style.css:60	Selector me is never used
+CssUnusedSymbol	src/style.css:61	Selector empty is never used
+CssUnusedSymbol	src/style.css:90	Selector on is never used
+CssUnusedSymbol	src/style.css:98	Selector op is never used
+CssUnusedSymbol	src/style.css:101	Selector sub is never used
+CssUnusedSymbol	src/style.css:105	Selector actions is never used
+CssUnusedSymbol	src/style.css:107	Selector danger is never used
+CssUnusedSymbol	src/style.css:108	Selector primary is never used
+GrazieInspection	src/core/config.ts:1	When '55-second' is used as a modifier, it is usually spelled with a hyphen.
+GrazieStyle	src/core/sigils.ts:3	British roots ending with '-our' usually have '-or' in American English
+GrazieStyle	src/core/sigils.ts:4	British roots ending with '-our' usually have '-or' in American English
+GrazieStyle	src/core/sigils.ts:4	British roots ending with '-our' usually have '-or' in American English
+GrazieStyle	src/core/config.ts:3	Consider using 'introduced'.
+GrazieStyle	src/core/schedule.ts:13	American English uses '-iz-' in suffixes
+GrazieStyle	src/core/game.ts:129	American English uses '-iz-' in suffixes
+GrazieStyle	src/audio.ts:1	American English uses '-iz-' in suffixes
+GrazieStyle	src/render.ts:122	American English uses '-er' instead of '-re'
+HtmlUnknownAttribute	src/main.ts:211	Attribute EXTERNAL_FRAGMENT is not allowed here
+HtmlUnknownAttribute	src/main.ts:212	Attribute EXTERNAL_FRAGMENT is not allowed here
+TypeScriptFieldCanBeMadeReadonly	src/render.ts:89	Field can be readonly

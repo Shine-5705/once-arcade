@@ -16,6 +16,20 @@
       <div class="hud-r"><div class="mult" id="hud-mult">×1.00</div><div class="label" id="hud-streak">streak 0</div></div>
     </div>
     <div id="overlay"></div>
+    <template id="tpl-op"><div class="panel" role="dialog" aria-label="Operator settings">
+      <h2>Booth operator</h2><div class="sub">Shift+O or five quick taps in the top-left corner opens this. Settings stay on this device.</div>
+      <label>Pattern <select id="o-mode"><option value="daily">Daily (same for everyone today)</option><option value="session">Session code</option></select></label>
+      <label>Session code <input type="text" id="o-session" maxlength="16" /></label>
+      <label>Run length <select id="o-len"><option value="standard">Standard, 55 s</option><option value="quick">Quick, 40 s (busy booth)</option></select></label>
+      <label>Sound <input type="checkbox" id="o-sound"/></label>
+      <label>Reduced motion <input type="checkbox" id="o-rm"/></label>
+      <label>Back to start after (s) <input type="text" id="o-idle"  style="width:70px"/></label>
+      <div class="actions">
+        <button class="primary" id="o-save">Save and close</button>
+        <button id="o-full">Fullscreen</button>
+        <button id="o-csv">Export board (CSV)</button>
+        <button class="danger" id="o-reset">Clear today's board (<span id="o-count"></span>)</button>
+      </div></div></template>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

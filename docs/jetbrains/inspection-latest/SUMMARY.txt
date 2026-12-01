@@ -1,0 +1,7 @@
+CssUnusedSymbol	src/style.css:59	Selector me is never used
+CssUnusedSymbol	src/style.css:60	Selector empty is never used
+CssUnusedSymbol	src/style.css:97	Selector op is never used
+CssUnusedSymbol	src/style.css:100	Selector sub is never used
+CssUnusedSymbol	src/style.css:104	Selector actions is never used
+CssUnusedSymbol	src/style.css:106	Selector danger is never used
+CssUnusedSymbol	src/style.css:107	Selector primary is never used
