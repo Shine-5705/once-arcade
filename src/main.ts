@@ -356,3 +356,6 @@ Object.defineProperty(window, '__once', { get: () => ({ screen, game, rect: rend
 
 showAttract()
 requestAnimationFrame(frame)
+
+// offline after first load (booth Wi-Fi is unreliable); skipped on localhost dev server
+if ('serviceWorker' in navigator && location.protocol === 'https:') void navigator.serviceWorker.register('./sw.js')

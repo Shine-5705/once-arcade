@@ -52,6 +52,6 @@ of 1,500 / 2,500 / 3,500 / 4,500, which were picked to spread these bot runs. We
 booth play.
 
 ## Assets
-Everything is original: the sigils are drawn in code (6 outlines × 4 inner marks, each mark also has its own colour
-so the set stays readable for colour-blind players) and all sound is synthesised with WebAudio. No fonts, images,
+Everything is original: the sigils are drawn in code (6 outlines × 4 inner marks, each mark also has its own color
+so the set stays readable for color-blind players) and all sound is synthesized with WebAudio. No fonts, images,
 music or game IP from third parties. The game doesn't use or imitate any Riot Games title, art or names.
